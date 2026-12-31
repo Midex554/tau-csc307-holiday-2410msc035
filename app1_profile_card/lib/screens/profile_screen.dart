@@ -134,15 +134,23 @@ class ProfileScreen extends StatelessWidget {
                 BoxShadow(color: Color(0x99FFFFFF), blurRadius: 20),
               ],
             ),
-            child: CircleAvatar(
-              radius: 52,
-              backgroundColor: const Color(0xFF0A3FBF),
-              child: Text(
-                student.initials,
-                style: const TextStyle(
-                  fontSize: 40,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.white,
+            child: ClipOval(
+              child: Image.asset(
+                'assets/images/WhatsApp Image 2026-12-31 at 12.48.46 AM.jpeg',
+                width: 104,
+                height: 104,
+                fit: BoxFit.cover,
+                errorBuilder: (context, error, stackTrace) => CircleAvatar(
+                  radius: 52,
+                  backgroundColor: const Color(0xFF0A3FBF),
+                  child: Text(
+                    student.initials,
+                    style: const TextStyle(
+                      fontSize: 40,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
             ),
